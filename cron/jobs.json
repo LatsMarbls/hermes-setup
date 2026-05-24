@@ -1,0 +1,85 @@
+{
+  "jobs": [
+    {
+      "id": "50552b24206b",
+      "name": "HRIS-Auto-Attack",
+      "prompt": "",
+      "skills": [
+        "project-analysis"
+      ],
+      "skill": "project-analysis",
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 8 * * *",
+        "display": "0 8 * * *"
+      },
+      "schedule_display": "0 8 * * *",
+      "repeat": {
+        "times": null,
+        "completed": 1
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-05-22T20:55:45.481567+08:00",
+      "next_run_at": "2026-05-24T08:00:00+08:00",
+      "last_run_at": "2026-05-23T08:05:28.018277+08:00",
+      "last_status": "ok",
+      "last_error": null,
+      "last_delivery_error": null,
+      "deliver": "discord",
+      "origin": null,
+      "enabled_toolsets": null,
+      "workdir": "D:\\Herd\\HRIS",
+      "profile": null
+    },
+    {
+      "id": "f75e2210982f",
+      "name": "HRIS-Auto-Attack-2",
+      "prompt": "",
+      "skills": [
+        "project-analysis"
+      ],
+      "skill": "project-analysis",
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 13 * * *",
+        "display": "0 13 * * *"
+      },
+      "schedule_display": "0 13 * * *",
+      "repeat": {
+        "times": null,
+        "completed": 1
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-05-22T20:55:46.567855+08:00",
+      "next_run_at": "2026-05-24T13:00:00+08:00",
+      "last_run_at": "2026-05-23T13:00:42.914773+08:00",
+      "last_status": "ok",
+      "last_error": null,
+      "last_delivery_error": null,
+      "deliver": "discord",
+      "origin": null,
+      "enabled_toolsets": null,
+      "workdir": "D:\\Herd\\HRIS",
+      "profile": null
+    }
+  ],
+  "updated_at": "2026-05-23T13:00:42.916777+08:00"
+}

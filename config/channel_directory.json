@@ -1,0 +1,60 @@
+{
+  "updated_at": "2026-05-23T21:28:52.688334",
+  "platforms": {
+    "discord": [
+      {
+        "id": "1506689283245871285",
+        "name": "general",
+        "guild": "geng2x",
+        "type": "channel"
+      },
+      {
+        "id": "1188092040647557144",
+        "name": "piana",
+        "guild": "geng2x",
+        "type": "channel"
+      },
+      {
+        "id": "1506668774978228396",
+        "name": "latsmarbls",
+        "type": "dm",
+        "thread_id": null
+      },
+      {
+        "id": "1507358761818521610:1507358761818521610",
+        "name": "geng2x / #piana / can you see this? / topic 1507358761818521610",
+        "type": "thread",
+        "thread_id": "1507358761818521610"
+      },
+      {
+        "id": "1507561625312559244:1507561625312559244",
+        "name": "geng2x / #piana / do you know me? / topic 1507561625312559244",
+        "type": "thread",
+        "thread_id": "1507561625312559244"
+      }
+    ],
+    "telegram": [],
+    "whatsapp": [],
+    "slack": [],
+    "signal": [],
+    "mattermost": [],
+    "matrix": [],
+    "homeassistant": [],
+    "email": [],
+    "sms": [],
+    "dingtalk": [],
+    "msgraph_webhook": [],
+    "feishu": [],
+    "wecom": [],
+    "wecom_callback": [],
+    "weixin": [],
+    "bluebubbles": [],
+    "qqbot": [],
+    "yuanbao": [],
+    "google_chat": [],
+    "irc": [],
+    "line": [],
+    "simplex": [],
+    "teams": []
+  }
+}

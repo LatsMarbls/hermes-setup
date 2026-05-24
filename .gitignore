@@ -1,0 +1,36 @@
+# =============================================================================
+# HERMES SETUP - .gitignore
+# =============================================================================
+# The env/ folder contains secrets (API keys, OAuth tokens, credential pools).
+# Do NOT commit it to public repos. If you use a private repo, still consider
+# encrypting env/ with git-crypt, sops, or a similar tool.
+
+# Secrets (API keys, tokens, credentials)
+env/
+.env
+
+# Runtime state (sessions, databases, caches)
+state.db*
+kanban.db*
+logs/
+sessions/
+pastes/
+cache/
+audio_cache/
+image_cache/
+images/
+sandboxes/
+lsp/
+pairing/
+
+# Temp/debug files
+.history
+.interrupt_debug.log
+.update_check
+.processes.json
+models_dev_cache.json
+.skills_prompt_snapshot.json
+
+# OS metadata
+.DS_Store
+Thumbs.db
